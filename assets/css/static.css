@@ -1,0 +1,10 @@
+.rank-icon {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    filter: drop-shadow(0 3px 8px #0008)
+}
+
+.rank-picker select[hidden] {
+    display: none
+}
